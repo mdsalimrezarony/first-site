@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hello Zero to Launch</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav aria-label="Main">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+    <h1 id="heading" aria-live="polite">Hello Zero to Launch</h1>
+    <p>This is my first web page. Click the button to change the heading.</p>
+    <button id="change-button" type="button">Change heading</button>
+  </main>
+
+  <script>
+    const originalText = "Hello Zero to Launch";
+    const newText = "You just launched!";
+
+    const heading = document.getElementById("heading");
+    const button = document.getElementById("change-button");
+
+    button.addEventListener("click", () => {
+      heading.textContent =
+        heading.textContent === originalText ? newText : originalText;
+    });
+  </script>
+</body>
+</html>

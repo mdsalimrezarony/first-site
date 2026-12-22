@@ -1,0 +1,76 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  color: #1f2933;
+  background: #f5f7fa;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: white;
+  border-bottom: 1px solid #d9e0e8;
+}
+
+nav a {
+  padding: 8px 16px;
+  border-radius: 8px;
+  color: #1d5fbf;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background: #e8effa;
+}
+
+nav a:focus-visible {
+  outline: 2px solid #1d5fbf;
+  outline-offset: 2px;
+}
+
+nav a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+main {
+  flex: 1;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  line-height: 1.2;
+}
+
+p {
+  margin: 16px 0 24px;
+  font-size: 1.125rem;
+}
+
+button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 600;
+  color: white;
+  background: #1d5fbf;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #174c99;
+}
